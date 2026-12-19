@@ -12,6 +12,7 @@ import memoryImg from "../assets/memory-card.png";
 import wordImg from "../assets/word-hunting.png";
 import vehicleImg from "../assets/vehicle-service.png";
 import githubImg from "../assets/github-analyzer.png";
+import tailor from "../assets/tailor.png";
 
 import "../styles/Projects.css";
 
@@ -60,7 +61,7 @@ const projects = [
         ],
         technologies: ["React", "JavaScript", "CSS"],
         image: wordImg,
-        github: "https://github.com/hodbesanjana06"
+        github: "https://github.com/hodbesanjana06/Word-hunter-game-"
     },
     {
         id: 4,
@@ -88,6 +89,7 @@ const projects = [
             "Organized application workflow"
         ],
         technologies: ["Python", "Django"],
+        image :tailor,
         github: "https://github.com/hodbesanjana06/Tailor-Management-System"
     },
     {
@@ -102,7 +104,7 @@ const projects = [
             "Upload and download artwork"
         ],
         technologies: ["React", "JavaScript", "HTML Canvas", "CSS"],
-        github: "https://github.com/hodbesanjana06"
+        github: "https://github.com/hodbesanjana06/sketch-art-studio"
     },
     
     {

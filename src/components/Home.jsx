@@ -94,7 +94,7 @@ function Home() {
                         </a>
 
                         <a
-                            href="mailto:your-email@gmail.com"
+                            href="mailto:hodbesanjana@gmail.com"
                             aria-label="Email"
                         >
                             <FiMail />
