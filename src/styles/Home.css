@@ -590,3 +590,84 @@
         filter: none;
     }
 }
+
+
+
+
+
+
+
+
+/* MOBILE RESPONSIVE FIX */
+@media (max-width: 600px) {
+
+    .home-section {
+        width: calc(100% - 16px);
+        padding: 95px 20px 85px;
+        min-height: auto;
+    }
+
+    .home-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 45px;
+        min-width: 0;
+    }
+
+    .home-content {
+        min-width: 0;
+    }
+
+    .home-name {
+        font-size: clamp(45px, 12vw, 58px);
+        letter-spacing: -2px;
+    }
+
+    .name-solid,
+    .name-outline {
+        white-space: nowrap;
+    }
+
+    .availability {
+        flex-wrap: wrap;
+        font-size: 8px;
+        line-height: 1.6;
+    }
+
+    .home-description {
+        width: 100%;
+        font-size: 13px;
+        overflow-wrap: break-word;
+    }
+
+    .home-role {
+        font-size: 11px;
+    }
+
+    .code-card-wrapper {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .code-tabs {
+        overflow-x: auto;
+    }
+
+    .code-tabs span {
+        flex-shrink: 0;
+    }
+
+    .floating-label {
+        right: 5px;
+        bottom: -18px;
+        font-size: 7px;
+    }
+
+    .home-bottom-label {
+        left: 6%;
+        right: 6%;
+        font-size: 6px;
+        letter-spacing: 0;
+    }
+}
+
+
