@@ -1,7 +1,4 @@
-<<<<<<< HEAD
-=======
 
->>>>>>> 4bfd26bb9bf6b756764eb5a5960f2fd6e36f6235
 import {
     FiGithub,
     FiLinkedin,
@@ -15,7 +12,6 @@ function Home() {
     return (
         <section className="home-section" id="home">
 
-            {/* Top brand */}
             <header className="top-brand">
                 <div className="brand-logo">&lt;/&gt;</div>
                 <span className="brand-name">SANJANA.DEV</span>
@@ -23,7 +19,6 @@ function Home() {
 
             <div className="home-layout">
 
-                {/* Left content */}
                 <div className="home-content">
 
                     <div className="availability">
@@ -32,46 +27,32 @@ function Home() {
                         <span className="status-end"></span>
                     </div>
 
-<<<<<<< HEAD
                     {/* Animated name */}
                     <h1 className="home-name">
                         <span className="name-solid">
-                            SANJANA
+                            {"SANJANA".split("").map((letter, index) => (
+                                <span
+                                    className="animated-letter"
+                                    key={`first-${index}`}
+                                    style={{ "--i": index }}
+                                >
+                                    {letter}
+                                </span>
+                            ))}
                         </span>
 
                         <span className="name-outline">
-                            HODBE.
+                            {"HODBE.".split("").map((letter, index) => (
+                                <span
+                                    className="animated-letter"
+                                    key={`last-${index}`}
+                                    style={{ "--i": index + 7 }}
+                                >
+                                    {letter}
+                                </span>
+                            ))}
                         </span>
                     </h1>
-=======
-                    
-<h1 className="home-name">
-    <span className="name-solid">
-        {"SANJANA".split("").map((letter, index) => (
-            <span
-                className="animated-letter"
-                key={`first-${index}`}
-                style={{ "--i": index }}
-            >
-                {letter}
-            </span>
-        ))}
-    </span>
-
-    <span className="name-outline">
-        {"HODBE.".split("").map((letter, index) => (
-            <span
-                className="animated-letter"
-                key={`last-${index}`}
-                style={{ "--i": index + 7 }}
-            >
-                {letter}
-            </span>
-        ))}
-    </span>
-</h1>
-
->>>>>>> 4bfd26bb9bf6b756764eb5a5960f2fd6e36f6235
 
                     <div className="orange-underline"></div>
 
@@ -80,24 +61,16 @@ function Home() {
                     </h2>
 
                     <p className="home-description">
-<<<<<<< HEAD
                         Building responsive websites using React and modern
                         technologies. Turning ideas into simple, attractive,
                         and user-friendly web experiences.
                     </p>
 
-                    {/* Main buttons */}
-=======
-                       Building responsive websites using React and modern technologies. Turning ideas into simple, attractive, and user-friendly web experiences.
-                    </p>
-
->>>>>>> 4bfd26bb9bf6b756764eb5a5960f2fd6e36f6235
                     <div className="home-actions">
                         <a href="#projects" className="primary-btn">
                             EXPLORE MY WORK
                             <FiArrowRight />
                         </a>
-<<<<<<< HEAD
 
                         <a
                             href="/Sanjana_Hodbe_Resume.pdf"
@@ -108,11 +81,6 @@ function Home() {
                         </a>
                     </div>
 
-                    {/* Social icons - original icons and links */}
-=======
-                    </div>
-
->>>>>>> 4bfd26bb9bf6b756764eb5a5960f2fd6e36f6235
                     <div className="home-socials">
                         <a
                             href="https://github.com/hodbesanjana06"
@@ -166,13 +134,7 @@ function Home() {
                         <div className="code-body">
                             <div className="code-line">
                                 <span className="line-number">01</span>
-<<<<<<< HEAD
                                 <span className="code-purple">const</span>{" "}
-=======
-                                <span className="code-purple">
-                                    const
-                                </span>{" "}
->>>>>>> 4bfd26bb9bf6b756764eb5a5960f2fd6e36f6235
                                 developer = {"{"}
                             </div>
 
@@ -256,8 +218,4 @@ function Home() {
     );
 }
 
-<<<<<<< HEAD
 export default Home;
-=======
-export default Home;
->>>>>>> 4bfd26bb9bf6b756764eb5a5960f2fd6e36f6235
