@@ -41,11 +41,8 @@ function Footer() {
 
             <div className="footer-bottom">
                 <p>
-<<<<<<< HEAD
                     © {new Date().getFullYear()} Sanjana Hodbe.
-=======
                     © {new Date().getFullYear()} Sanjana.
->>>>>>> 4bfd26bb9bf6b756764eb5a5960f2fd6e36f6235
                     All rights reserved.
                 </p>
             </div>

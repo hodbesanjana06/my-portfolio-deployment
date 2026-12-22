@@ -1,8 +1,14 @@
 
-import { FiMapPin, FiBookOpen, FiCalendar } from "react-icons/fi";
+import {
+    FiMapPin,
+    FiBookOpen,
+    FiCalendar
+} from "react-icons/fi";
+
 import "../styles/Education.css";
 
 function Education() {
+
     const courses = [
         "Data Structures and Algorithms",
         "Database Management Systems",
@@ -16,13 +22,19 @@ function Education() {
         <section className="education-section" id="education">
 
             <div className="education-heading">
-<<<<<<< HEAD
-                <span className="section-label">04 / MY BACKGROUND</span>
-=======
-                <span className="section-label">03 / MY BACKGROUND</span>
->>>>>>> 4bfd26bb9bf6b756764eb5a5960f2fd6e36f6235
-                <h2>EDUCATION<span>.</span></h2>
-                <p>My academic background and qualification.</p>
+
+                <span className="section-label">
+                    04 / MY BACKGROUND
+                </span>
+
+                <h2>
+                    EDUCATION<span>.</span>
+                </h2>
+
+                <p>
+                    My academic background and qualification.
+                </p>
+
             </div>
 
             <div className="education-timeline">
@@ -34,6 +46,7 @@ function Education() {
                 <div className="education-card">
 
                     <div className="education-top">
+
                         <span className="education-tag">
                             UNDERGRADUATE DEGREE
                         </span>
@@ -41,15 +54,20 @@ function Education() {
                         <span className="education-year">
                             2021 — 2024
                         </span>
+
                     </div>
 
                     <div className="education-content">
+
                         <div className="education-icon">
                             <FiBookOpen />
                         </div>
 
                         <div className="education-info">
-                            <h3>Bachelor of Computer Applications (BCA)</h3>
+
+                            <h3>
+                                Bachelor of Computer Applications (BCA)
+                            </h3>
 
                             <h4>
                                 Savitribai Phule Pune University (SPPU)
@@ -57,9 +75,13 @@ function Education() {
 
                             <div className="education-location">
                                 <FiMapPin />
-                                <span>Pune, Maharashtra - India</span>
+                                <span>
+                                    Pune, Maharashtra - India
+                                </span>
                             </div>
+
                         </div>
+
                     </div>
 
                     <p className="education-description">
@@ -70,15 +92,22 @@ function Education() {
                     </p>
 
                     <div className="education-courses">
+
                         <h5>KEY COURSES</h5>
 
                         <div className="course-list">
+
                             {courses.map((course, index) => (
-                                <span className="course-item" key={index}>
+                                <span
+                                    className="course-item"
+                                    key={index}
+                                >
                                     {course}
                                 </span>
                             ))}
+
                         </div>
+
                     </div>
 
                     <div className="education-footer">
@@ -87,6 +116,7 @@ function Education() {
                     </div>
 
                 </div>
+
             </div>
 
         </section>

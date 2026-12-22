@@ -51,6 +51,7 @@ function Contact() {
             );
 
             setStatus("success");
+
             setFormData({
                 name: "",
                 email: "",
@@ -81,8 +82,6 @@ function Contact() {
             </div>
 
             <div className="contact-container">
-
-                {/* Contact Form */}
 
                 <div className="contact-form-card">
 
@@ -144,7 +143,7 @@ function Contact() {
                                 value={formData.message}
                                 onChange={handleChange}
                                 required
-                            ></textarea>
+                            />
                         </div>
 
                         <button
@@ -153,27 +152,26 @@ function Contact() {
                             disabled={loading}
                         >
                             {loading ? "Sending..." : "Send Message"}
-
                             <FiSend />
                         </button>
 
                         {status === "success" && (
                             <p className="form-success">
-                                Message sent successfully! I'll get back to you soon.
+                                Message sent successfully!
+                                I'll get back to you soon.
                             </p>
                         )}
 
                         {status === "error" && (
                             <p className="form-error">
-                                Something went wrong. Please try again.
+                                Something went wrong.
+                                Please try again.
                             </p>
                         )}
 
                     </form>
 
                 </div>
-
-                {/* Contact Information */}
 
                 <div className="contact-info-card">
 
@@ -192,7 +190,9 @@ function Contact() {
 
                         <div>
                             <span>Email</span>
-                            <a href="mailto:hodbesanjana@gmail.com">hodbesanjana@gmail.com</a>
+                            <a href="mailto:hodbesanjana@gmail.com">
+                                hodbesanjana@gmail.com
+                            </a>
                         </div>
 
                     </div>
@@ -235,11 +235,8 @@ function Contact() {
 
                         <a
                             href="https://www.linkedin.com/in/sanjana-hodbe/"
-<<<<<<< HEAD
                             target="_blank"
                             rel="noreferrer"
-=======
->>>>>>> 4bfd26bb9bf6b756764eb5a5960f2fd6e36f6235
                             aria-label="LinkedIn"
                         >
                             <FiLinkedin />

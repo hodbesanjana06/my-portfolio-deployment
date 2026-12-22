@@ -6,11 +6,8 @@
 .footer-section {
     width: 100%;
     margin-top: 40px;
-<<<<<<< HEAD
     padding: 35px max(7%, calc((100% - 1250px) / 2)) 130px;
-=======
     padding: 35px max(7%, calc((100% - 1250px) / 2)) 20px;
->>>>>>> 4bfd26bb9bf6b756764eb5a5960f2fd6e36f6235
 
     background: linear-gradient(
         180deg,
