@@ -192,9 +192,7 @@ function Contact() {
 
                         <div>
                             <span>Email</span>
-                            <a href="hodbesanjana@gmail.com">
-                                hodbesanjana@gmail.com
-                            </a>
+                            <a href="mailto:hodbesanjana@gmail.com">hodbesanjana@gmail.com</a>
                         </div>
 
                     </div>
