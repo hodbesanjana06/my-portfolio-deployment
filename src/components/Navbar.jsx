@@ -2,7 +2,10 @@
 import { useState } from "react";
 import {
     FiHome,
+<<<<<<< HEAD
     FiUser,
+=======
+>>>>>>> 4bfd26bb9bf6b756764eb5a5960f2fd6e36f6235
     FiZap,
     FiFolder,
     FiBookOpen,
@@ -16,7 +19,10 @@ function Navbar() {
 
     const navLinks = [
         { name: "Home", icon: <FiHome />, link: "#home" },
+<<<<<<< HEAD
         // { name: "About", icon: <FiUser />, link: "#about" },
+=======
+>>>>>>> 4bfd26bb9bf6b756764eb5a5960f2fd6e36f6235
         { name: "Skills", icon: <FiZap />, link: "#skills" },
         { name: "Projects", icon: <FiFolder />, link: "#projects" },
         { name: "Education", icon: <FiBookOpen />, link: "#education" },

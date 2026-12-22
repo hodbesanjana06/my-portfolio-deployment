@@ -16,7 +16,11 @@ function Education() {
         <section className="education-section" id="education">
 
             <div className="education-heading">
+<<<<<<< HEAD
                 <span className="section-label">04 / MY BACKGROUND</span>
+=======
+                <span className="section-label">03 / MY BACKGROUND</span>
+>>>>>>> 4bfd26bb9bf6b756764eb5a5960f2fd6e36f6235
                 <h2>EDUCATION<span>.</span></h2>
                 <p>My academic background and qualification.</p>
             </div>

@@ -19,6 +19,7 @@ import "../styles/Projects.css";
 const projects = [
     {
         id: 1,
+<<<<<<< HEAD
         name: "Vehicle Service Booking",
         category: "WEB APPLICATION",
         description:
@@ -37,6 +38,8 @@ const projects = [
     },
     {
         id: 2,
+=======
+>>>>>>> 4bfd26bb9bf6b756764eb5a5960f2fd6e36f6235
         name: "Smart Resume Builder",
         category: "FEATURED PROJECT",
         description:
@@ -48,6 +51,7 @@ const projects = [
         ],
         technologies: ["React", "JavaScript", "Bootstrap", "CSS"],
         image: resumeImg,
+<<<<<<< HEAD
         live: "", // TODO: paste the Vercel live-demo URL here after deploying
         github: "https://github.com/hodbesanjana06/resume-builder",
     },
@@ -70,6 +74,13 @@ const projects = [
     },
     {
         id: 4,
+=======
+        github: "https://github.com/hodbesanjana06/resume-builder",
+        featured: true
+    },
+    {
+        id: 2,
+>>>>>>> 4bfd26bb9bf6b756764eb5a5960f2fd6e36f6235
         name: "Memory Match",
         category: "REACT PROJECT",
         description:
@@ -81,15 +92,50 @@ const projects = [
         ],
         technologies: ["React", "JavaScript", "CSS"],
         image: memoryImg,
+<<<<<<< HEAD
         live: "", // TODO: paste the Vercel live-demo URL here after deploying
         github: "https://github.com/hodbesanjana06/Memory-card-game"
     },
+=======
+        github: "https://github.com/hodbesanjana06/Memory-card-game"
+    },
+    {
+        id: 3,
+        name: "Word Hunting Game",
+        category: "REACT PROJECT",
+        description:
+            "An interactive word hunting game developed using React, focusing on word discovery and user interaction.",
+        features: [
+            "Interactive gameplay",
+            "Word hunting activity",
+            "Responsive interface"
+        ],
+        technologies: ["React", "JavaScript", "CSS"],
+        image: wordImg,
+        github: "https://github.com/hodbesanjana06/Word-hunter-game-"
+    },
+    {
+        id: 4,
+        name: "Vehicle Service Booking",
+        category: "WEB APPLICATION",
+        description:
+            "A React-based vehicle service booking application designed to provide a convenient booking experience.",
+        features: [
+            "Vehicle service interface",
+            "Booking-focused workflow"
+        ],
+        technologies: ["React", "JavaScript", "CSS"],
+        image: vehicleImg,
+        github: "https://github.com/hodbesanjana06/vehicle-service-booking-system"
+    },
+>>>>>>> 4bfd26bb9bf6b756764eb5a5960f2fd6e36f6235
     
     {
         id: 5,
         name: "Tailor Management System",
         category: "WEB APPLICATION",
         description:
+<<<<<<< HEAD
             "A web-based tailoring management system to manage customer details, orders and payments, built with Python, Django and SQLite.",
         features: [
             "Customer and order management",
@@ -99,6 +145,15 @@ const projects = [
         technologies: ["Python", "Django", "SQLite"],
         image :tailor,
         live: "", // TODO: paste the Vercel live-demo URL here after deploying
+=======
+            "A web application developed using Python and Django for a tailor management workflow.",
+        features: [
+            "Django-based application",
+            "Organized application workflow"
+        ],
+        technologies: ["Python", "Django"],
+        image :tailor,
+>>>>>>> 4bfd26bb9bf6b756764eb5a5960f2fd6e36f6235
         github: "https://github.com/hodbesanjana06/Tailor-Management-System"
     },
     {
@@ -113,6 +168,7 @@ const projects = [
             "Upload and download artwork"
         ],
         technologies: ["React", "JavaScript", "HTML Canvas", "CSS"],
+<<<<<<< HEAD
         live: "", // TODO: paste the Vercel live-demo URL here after deploying
         github: "https://github.com/hodbesanjana06/sketch-art-studio"
     },
@@ -131,6 +187,24 @@ const projects = [
         image: wordImg,
         live: "", // TODO: paste the Vercel live-demo URL here after deploying
         github: "https://github.com/hodbesanjana06/Word-hunter-game-"
+=======
+        github: "https://github.com/hodbesanjana06/sketch-art-studio"
+    },
+    
+    {
+        id: 7,
+        name: "GitHub Profile Analyzer",
+        category: "JAVASCRIPT PROJECT",
+        description:
+            "A JavaScript project focused on analyzing and displaying GitHub profile information.",
+        features: [
+            "GitHub profile analysis",
+            "Profile information display"
+        ],
+        technologies: ["JavaScript"],
+        image: githubImg,
+        github: "https://github.com/hodbesanjana06/github-profile-analyzer"
+>>>>>>> 4bfd26bb9bf6b756764eb5a5960f2fd6e36f6235
     }
 ];
 
@@ -192,6 +266,7 @@ function ProjectCard({ project }) {
                 </div>
 
                 <div className="project-card-footer">
+<<<<<<< HEAD
                     {project.live && (
                         <a
                             href={project.live}
@@ -204,6 +279,8 @@ function ProjectCard({ project }) {
                         </a>
                     )}
 
+=======
+>>>>>>> 4bfd26bb9bf6b756764eb5a5960f2fd6e36f6235
                     <a
                         href={project.github}
                         target="_blank"
@@ -270,6 +347,14 @@ function Projects() {
                     </button>
                 </div>
 
+<<<<<<< HEAD
+=======
+                <div className="projects-bottom-note">
+                    <span></span>
+                    MORE PROJECTS COMING SOON
+                    <span></span>
+                </div>
+>>>>>>> 4bfd26bb9bf6b756764eb5a5960f2fd6e36f6235
 
             </div>
         </section>

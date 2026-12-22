@@ -156,15 +156,23 @@
     display: inline-block;
 
     opacity: 0;
+<<<<<<< HEAD
     transform: translateY(20px);
 
     animation: letterReveal 0.7s ease-out forwards;
+=======
+    transform: translateY(35px) rotateX(-70deg);
+    filter: blur(8px);
+
+    animation: letterReveal 5s ease-in-out infinite;
+>>>>>>> 4bfd26bb9bf6b756764eb5a5960f2fd6e36f6235
     animation-delay: calc(var(--i) * 0.08s);
 }
 
 /* Repeating animation */
 
 @keyframes letterReveal {
+<<<<<<< HEAD
     from {
         opacity: 0;
         transform: translateY(20px);
@@ -173,6 +181,24 @@
     to {
         opacity: 1;
         transform: translateY(0);
+=======
+    0%, 5% {
+        opacity: 0;
+        transform: translateY(35px) rotateX(-70deg);
+        filter: blur(8px);
+    }
+
+    18%, 72% {
+        opacity: 1;
+        transform: translateY(0) rotateX(0);
+        filter: blur(0);
+    }
+
+    88%, 100% {
+        opacity: 0;
+        transform: translateY(-30px) rotateX(40deg);
+        filter: blur(8px);
+>>>>>>> 4bfd26bb9bf6b756764eb5a5960f2fd6e36f6235
     }
 }
 
@@ -210,6 +236,7 @@
 }
 
 /* ==============================
+<<<<<<< HEAD
    BUTTONS
 ============================== */
 
@@ -226,6 +253,16 @@
 
 .primary-btn,
 .secondary-btn {
+=======
+   BUTTON
+============================== */
+
+.home-actions {
+    margin-top: 25px;
+}
+
+.primary-btn {
+>>>>>>> 4bfd26bb9bf6b756764eb5a5960f2fd6e36f6235
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -233,11 +270,18 @@
 
     padding: 15px 20px;
 
+<<<<<<< HEAD
+=======
+    background: #ff633e;
+    color: #101010;
+
+>>>>>>> 4bfd26bb9bf6b756764eb5a5960f2fd6e36f6235
     font-family: "Space Mono", monospace;
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 0.4px;
 
+<<<<<<< HEAD
     text-decoration: none;
     cursor: pointer;
 
@@ -255,10 +299,18 @@
 .primary-btn:hover {
     background: #ff805f;
     border-color: #ff805f;
+=======
+    transition: 0.3s ease;
+}
+
+.primary-btn:hover {
+    background: #ff805f;
+>>>>>>> 4bfd26bb9bf6b756764eb5a5960f2fd6e36f6235
     transform: translateY(-3px);
     box-shadow: 0 8px 25px rgba(255, 99, 62, 0.2);
 }
 
+<<<<<<< HEAD
 /* Secondary button */
 
 .secondary-btn {
@@ -274,6 +326,8 @@
     transform: translateY(-3px);
 }
 
+=======
+>>>>>>> 4bfd26bb9bf6b756764eb5a5960f2fd6e36f6235
 /* ==============================
    SOCIAL ICONS
 ============================== */
@@ -591,7 +645,43 @@
 
 /* Small mobile */
 
+<<<<<<< HEAD
 @media (max-width: 600px) {
+=======
+@media (max-width: 380px) {
+    .home-name {
+        font-size: 53px;
+    }
+
+    .home-bottom-label {
+        font-size: 6px;
+    }
+}
+
+/* ==============================
+   ACCESSIBILITY
+============================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .animated-letter {
+        animation: none;
+        opacity: 1;
+        transform: none;
+        filter: none;
+    }
+}
+
+
+
+
+
+
+
+
+/* MOBILE RESPONSIVE FIX */
+@media (max-width: 600px) {
+
+>>>>>>> 4bfd26bb9bf6b756764eb5a5960f2fd6e36f6235
     .home-section {
         width: calc(100% - 16px);
         padding: 95px 20px 85px;
@@ -634,6 +724,7 @@
         font-size: 11px;
     }
 
+<<<<<<< HEAD
     .home-actions {
         gap: 10px;
     }
@@ -645,6 +736,8 @@
         gap: 8px;
     }
 
+=======
+>>>>>>> 4bfd26bb9bf6b756764eb5a5960f2fd6e36f6235
     .code-card-wrapper {
         width: 100%;
         min-width: 0;
@@ -672,6 +765,7 @@
     }
 }
 
+<<<<<<< HEAD
 /* Very small mobile */
 
 @media (max-width: 380px) {
@@ -952,4 +1046,6 @@
         transition: none;
     }
 }
+=======
+>>>>>>> 4bfd26bb9bf6b756764eb5a5960f2fd6e36f6235
 

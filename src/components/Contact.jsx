@@ -235,8 +235,11 @@ function Contact() {
 
                         <a
                             href="https://www.linkedin.com/in/sanjana-hodbe/"
+<<<<<<< HEAD
                             target="_blank"
                             rel="noreferrer"
+=======
+>>>>>>> 4bfd26bb9bf6b756764eb5a5960f2fd6e36f6235
                             aria-label="LinkedIn"
                         >
                             <FiLinkedin />
