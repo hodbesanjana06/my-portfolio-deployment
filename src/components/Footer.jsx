@@ -41,7 +41,6 @@ function Footer() {
 
             <div className="footer-bottom">
                 <p>
-                    © {new Date().getFullYear()} Sanjana Hodbe.
                     © {new Date().getFullYear()} Sanjana.
                     All rights reserved.
                 </p>

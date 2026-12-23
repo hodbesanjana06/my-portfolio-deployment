@@ -1,5 +1,9 @@
 
 import {
+    useState
+} from "react";
+
+import {
     SiHtml5,
     SiCss,
     SiJavascript,
@@ -7,7 +11,6 @@ import {
     SiReact,
     SiBootstrap,
     SiDjango,
-    SiSqlite,
     SiGit,
     SiGithub
 } from "react-icons/si";
@@ -23,20 +26,29 @@ import "../styles/Skills.css";
 function Skills() {
 
     const skills = [
-        { name: "HTML", icon: <SiHtml5 /> },
-        { name: "CSS", icon: <SiCss /> },
-        { name: "JavaScript", icon: <SiJavascript /> },
-        { name: "React", icon: <SiReact /> },
-        { name: "Bootstrap", icon: <SiBootstrap /> },
-        { name: "Python", icon: <SiPython /> },
-        { name: "Django", icon: <SiDjango /> },
-        { name: "SQLite", icon: <SiSqlite /> },
-        { name: "Git", icon: <SiGit /> },
-        { name: "GitHub", icon: <SiGithub /> },
-        { name: "Data Structures", icon: <FiDatabase /> },
-        { name: "Web Development", icon: <FiCode /> },
-        { name: "API Integration", icon: <FiLink /> }
+        { name: "HTML", icon: <SiHtml5 />,  percent: 75 },
+        { name: "CSS", icon: <SiCss />,  percent: 65 },
+        { name: "JavaScript", icon: <SiJavascript />, percent: 75 },
+        { name: "React", icon: <SiReact />,  percent: 75 },
+        { name: "Bootstrap", icon: <SiBootstrap />, percent: 45 },
+        { name: "Python", icon: <SiPython />, percent: 65 },
+        { name: "Django", icon: <SiDjango />, percent: 40 },
+        { name: "Git", icon: <SiGit />, percent: 55 },
+        { name: "GitHub", icon: <SiGithub />,  percent: 65 },
+        { name: "Data Structures", icon: <FiDatabase />,  percent: 55 },
+        { name: "Web Development", icon: <FiCode />, percent: 70 },
+        { name: "API Integration", icon: <FiLink />,  percent: 60 }
     ];
+
+    const [flippedCards, setFlippedCards] = useState([]);
+
+    const handleFlip = (index) => {
+        setFlippedCards(prev =>
+            prev.includes(index)
+                ? prev.filter(item => item !== index)
+                : [...prev, index]
+        );
+    };
 
     return (
         <section className="skills-section" id="skills">
@@ -107,15 +119,55 @@ function Skills() {
                     <div className="skills-grid">
 
                         {skills.map((skill, index) => (
-                            <div className="skill-box" key={index}>
+                            <button
+                                type="button"
+                                className={`skill-box ${flippedCards.includes(index) ? "is-flipped" : ""}`}
+                                key={skill.name}
+                                onClick={() => handleFlip(index)}
+                                aria-label={`${skill.name}, ${skill.level}, ${skill.percent}%. Click to flip card.`}
+                                aria-pressed={flippedCards.includes(index)}
+                            >
 
-                                <div className="skill-icon">
-                                    {skill.icon}
+                                <div className="skill-card-inner">
+
+                                    {/* Front Side */}
+                                    <div className="skill-card-front">
+
+                                        <div className="skill-icon">
+                                            {skill.icon}
+                                        </div>
+
+                                        <span>{skill.name}</span>
+
+                                    </div>
+
+                                    {/* Back Side */}
+                                    <div className="skill-card-back">
+
+                                        <h4>{skill.name}</h4>
+
+                                        <span className="skill-level">
+                                            {skill.level}
+                                        </span>
+
+                                        <div className="skill-progress">
+                                            <div
+                                                className="skill-progress-fill"
+                                                style={{
+                                                    "--skill-percent": `${skill.percent}%`
+                                                }}
+                                            ></div>
+                                        </div>
+
+                                        <span className="skill-percent">
+                                            {skill.percent}%
+                                        </span>
+
+                                    </div>
+
                                 </div>
 
-                                <span>{skill.name}</span>
-
-                            </div>
+                            </button>
                         ))}
 
                     </div>

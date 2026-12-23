@@ -49,7 +49,6 @@ const projects = [
         image: resumeImg,
         live: "",
         github: "https://github.com/hodbesanjana06/resume-builder",
-        featured: true
     },
     {
         id: 3,
@@ -268,11 +267,7 @@ function Projects() {
                     </button>
                 </div>
 
-                <div className="projects-bottom-note">
-                    <span></span>
-                    MORE PROJECTS COMING SOON
-                    <span></span>
-                </div>
+                
 
             </div>
         </section>
