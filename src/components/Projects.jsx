@@ -30,7 +30,7 @@ const projects = [
         ],
         technologies: ["React", "JavaScript", "CSS"],
         image: vehicleImg,
-        live: "",
+        live: "https://vehicle-service-booking-system-theta.vercel.app",
         github: "https://github.com/hodbesanjana06/vehicle-service-booking-system",
         featured: true
     },
@@ -47,7 +47,7 @@ const projects = [
         ],
         technologies: ["React", "JavaScript", "Bootstrap", "CSS"],
         image: resumeImg,
-        live: "",
+        live: "https://resume-builder-3rsmpooax-portfolio-7dfa.vercel.app/",
         github: "https://github.com/hodbesanjana06/resume-builder",
     },
     {
@@ -79,7 +79,7 @@ const projects = [
         ],
         technologies: ["React", "JavaScript", "CSS"],
         image: memoryImg,
-        live: "",
+        live: "https://memory-card-game-gules-five.vercel.app/",
         github: "https://github.com/hodbesanjana06/Memory-card-game"
     },
     {
