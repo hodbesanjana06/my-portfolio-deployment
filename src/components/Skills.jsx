@@ -73,7 +73,7 @@ function Skills() {
                 <div className="skills-about" id="about">
 
                     <span className="skills-card-label">
-                        01 / ABOUT ME
+                         ABOUT ME
                     </span>
 
                     <h3>
@@ -113,7 +113,7 @@ function Skills() {
                 <div className="skills-tech">
 
                     <span className="skills-card-label">
-                        02 / MY TECHNOLOGIES
+                        MY TECHNOLOGIES
                     </span>
 
                     <div className="skills-grid">

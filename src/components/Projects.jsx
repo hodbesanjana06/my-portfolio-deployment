@@ -47,7 +47,7 @@ const projects = [
         ],
         technologies: ["React", "JavaScript", "Bootstrap", "CSS"],
         image: resumeImg,
-        live: ": https://resume-builder-nine-woad.vercel.app/",
+        live: "https://resume-builder-nine-woad.vercel.app/",
         github: "https://github.com/hodbesanjana06/resume-builder",
     },
     {
@@ -114,21 +114,7 @@ const projects = [
         live: "",
         github: "https://github.com/hodbesanjana06/Tailor-Management-System"
     },
-    {
-        id: 7,
-        name: "Sketch Art Studio",
-        category: "CREATIVE TOOL",
-        description:
-            "A browser-based drawing application built with React and HTML Canvas for creating digital artwork.",
-        features: [
-            "Canvas drawing",
-            "Brush and eraser tools",
-            "Upload and download artwork"
-        ],
-        technologies: ["React", "JavaScript", "HTML Canvas", "CSS"],
-        live: "",
-        github: "https://github.com/hodbesanjana06/sketch-art-studio"
-    }
+    
 ];
 
 function ProjectImage({ project }) {
