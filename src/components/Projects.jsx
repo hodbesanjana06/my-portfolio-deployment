@@ -47,7 +47,7 @@ const projects = [
         ],
         technologies: ["React", "JavaScript", "Bootstrap", "CSS"],
         image: resumeImg,
-        live: "https://resume-builder-3rsmpooax-portfolio-7dfa.vercel.app/",
+        live: ": https://resume-builder-nine-woad.vercel.app/",
         github: "https://github.com/hodbesanjana06/resume-builder",
     },
     {
